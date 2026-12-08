@@ -12,7 +12,7 @@
 
 <br><br>
 
-<img src="./assets/featured.svg" width="100%" alt="Featured: Vem Consulta — telemedicine platform, built, shipped and acquired" />
+<a href="https://vemconsulta.com.br"><img src="./assets/featured.svg" width="100%" alt="Featured: Vem Consulta — telemedicine platform built at EmpireTech and taken further at Grupo RioMais. vemconsulta.com.br" /></a>
 
 <br><br>
 

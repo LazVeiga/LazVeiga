@@ -1,99 +1,73 @@
-<!-- title -->
-<div id="user-content-toc">
-  <ul align="center">
-    <summary><h1 style="display: inline-block">Greetings! 🍸</h1></summary>
+<div align="center">
+
+<img src="./assets/hero.svg" width="100%" alt="Lázaro Veiga — I don't write code. I close problems." />
+
+<a href="https://linkedin.com/in/lazveiga"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:lazaro.veiga76@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<img src="https://img.shields.io/badge/Maceió,_Brazil-000000?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Maceió, Brazil" />
+
+<br><br>
+
+<img src="./assets/now.svg" width="100%" alt="Now: Founder at Triminus — Lobby, Academy, Urbanseko" />
+
+<br><br>
+
+<img src="./assets/featured.svg" width="100%" alt="Featured: Vem Consulta — telemedicine platform, built, shipped and acquired" />
+
+<br><br>
+
+<img src="./assets/track.svg" width="100%" alt="Track record: EmpireTech, Grupo RioMais, Triminus" />
+
 </div>
 
-![linha](https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif)
-
-<!-- GIF -->
-<p align="center">
-  <img height="100%" width="100%"
-    src="https://media1.tenor.com/m/zg1dKP-pQpIAAAAC/mafia-mafia-game.gif" alt="Imagem">
-</p>
-
-![linha](https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif)
-
-<!-- Presentation -->
-<p>
-  
-  [![Typing SVG](https://readme-typing-svg.demolab.com?font=Play&size=30&duration=4000&pause=100&color=FFFFFF&vCenter=true&random=false&width=1000&lines=Hello!+I'm+Veiga!)](https://git.io/typing-svg)
-
-  - 🌱 I’m currently learning NextJS, NodeJS, and Machine Learning.
-
-  - 📖 I am looking to learn Ruby, Ethical Hacking and Penetration Testing on Kali Linux, Websockets, and Data Security.
-
-  - 🔭 I am looking for an international job opportunity.
-</p>
-
-<!-- Dropdown -->
 <details>
-  <summary>👨‍💻 More about me</summary>
+<summary><b>&nbsp;The details, if you need them</b></summary>
+<br>
 
-  - 💬 I am 20 years old, currently living in Brazil.
+**Grupo RioMais · Product Engineer** <sub>2026</sub>
 
-  - 🌐 Languages
+- **Vem Consulta** and **RioMais Tele / Clube Mais**: evolved multi-tenant, white-label telemedicine platforms. Laravel API, Angular PWA, admin panels.
+- **Mais Recrutamento**: hiring-request system built from zero. Clean architecture, RBAC, state machine, business-day SLAs, immutable audit log, HR and executive dashboards.
+- **Product Owner**: turned HR, Board and Finance conversations into scope, business rules and tickets with acceptance criteria.
+- **Team**: split the work, wrote API contracts and step-by-step guides for interns, reviewed every line.
+- **QA & Design**: staging with evidence and definition of done. Screens and landing pages from Figma to Next.js.
 
-    * Currently on a journey to master English; progressing at an advanced level.
+**EmpireTech Solutions · Full Stack, Infra & QA** <sub>2024 – 2026</sub>
 
-    * Fluent in conversational Japanese at an intermediate level.
-   
-    * Currently diving into the beauty of the French language.
+- **AWS in production**: EC2 for app, admin and a self-hosted Jitsi. DNS, SSL, databases, Docker, Nginx and runbooks.
+- **Automation**: GitHub Actions on a self-hosted runner, scheduled jobs for reminders, reports, subscriptions and sync.
 
-  - ⚡ I genuinely believe that networking forms the fundamental basis for any form of prosperity.
 </details>
 
-<!-- (Soon) Links -->
+<div align="center">
 
-<!-- GithubStats -->
-<details>
-  <summary>📈 Github Stats</summary>
-  
-  ![LazVeiga GitHub stats](https://github-readme-stats.vercel.app/api?username=LazVeiga&show_icons=true&theme=gotham)
-  [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=LazVeiga&show_icons=true&theme=gotham)](https://github.com/LazVeiga/github-readme-stats)
-</details>
+<br>
 
-![linha](https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif)
+<img src="./assets/stack.svg" width="100%" alt="The stack" />
 
-<!-- (Soon) Portfolio -->
+<br><br>
 
-## 💎 Skills
-  <!-- Skills: Programming Languages -->
-  <div style="flex-basis: 48%;">
-    <h3>Languages</h3>
-    <img align="center" alt="Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-    <img align="center" alt="TS" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg">
-    <img align="center" alt="HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-    <img align="center" alt="CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-    <img align="center" alt="Json" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/json/json-original.svg">
-    <img align="center" alt="PHP" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg">
-    <img align="center" alt="Python" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg">
-  </div>
-  
-  <!-- Skills: Tools & Frameworks -->
-  <div style="flex-basis: 48%;">
-    <h3>Tools & Frameworks</h3>
-    <img align="center" alt="WebStorm" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/webstorm/webstorm-original.svg">
-    <img align="center" alt="PhpStorm" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/phpstorm/phpstorm-original.svg">
-    <img align="center" alt="AndroidStudio" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/androidstudio/androidstudio-original.svg">
-    <img align="center" alt="VScode" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg">
-    <img align="center" alt="Laravel" height="40" width="40" src="https://cdn.iconscout.com/icon/premium/png-512-thumb/laravel-9305885-7694084.png?f=webp&w=256">
-    <img align="center" alt="Postman" height="30" width="30" src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg">
-    <img align="center" alt="React" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg">
-    <img align="center" alt="Angular" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg">
-    <img align="center" alt="Git" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg">
-    <img align="center" alt="NextJS" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg">
-    <img align="center" alt="NodeJS" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg">
-  </div>
-  
-  <!-- (Soon) Skills: Libraries -->
-  <!-- <div style="flex-basis: 48%;">
-    <h3>Libraries</h3>
-  </div> -->
+<img src="https://skillicons.dev/icons?i=angular,react,nextjs,vue,ts,tailwind,threejs,laravel,php,nodejs&theme=dark&perline=10" alt="Frontend and backend" />
+<br>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,redis,supabase,aws,docker,nginx,githubactions,cloudflare,vercel&theme=dark&perline=10" alt="Data and infra" />
+<br>
+<img src="https://skillicons.dev/icons?i=figma,git,github,postman&theme=dark" alt="Product and tools" />
 
-  <!-- Skills: Databases -->
-  <div style="flex-basis: 48%;">
-    <h3>Databases</h3>
-    <img align="center" alt="MySQL" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg">
-    <img align="center" alt="PGSQL" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-plain.svg">
-  </div>
+<br><br>
+
+<img src="./assets/principles.svg" width="100%" alt="How I work: I don't get lucky. I get ready." />
+
+<br><br>
+
+<img src="./assets/languages.svg" width="100%" alt="Languages: Portuguese, English, Japanese, Spanish" />
+
+<br><br>
+
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=LazVeiga&show_icons=true&hide_border=true&bg_color=000000&title_color=F5F5F7&text_color=86868B&icon_color=BF5AF2&border_radius=24" alt="GitHub stats" />
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LazVeiga&layout=compact&hide_border=true&bg_color=000000&title_color=F5F5F7&text_color=86868B&border_radius=24" alt="Top languages" />
+
+<br><br>
+
+<a href="https://linkedin.com/in/lazveiga"><img src="./assets/footer.svg" width="100%" alt="You've seen the work. Now let's talk about yours." /></a>
+
+</div>

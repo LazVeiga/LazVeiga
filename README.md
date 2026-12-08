@@ -59,6 +59,29 @@
 
 <br><br>
 
+<img src="./assets/father.svg" width="100%" alt="The reference: my father, Ubirajara Veiga da Silva. Player, coach and the best leader I've known." />
+
+</div>
+
+<details>
+<summary><b>&nbsp;More about him</b></summary>
+<br>
+
+**Ubirajara Veiga da Silva** — player, coach, and the man who taught me leadership, humility and honesty.
+
+- **As a player:** Internacional, alongside Tite, a short spell at Grêmio, Caxias do Sul, and Universitario de Lima, where he became an idol.
+- **As a coach:** Uzbekistan's national team, Pakhtakor, Kariya FC in Japan, a 45-game unbeaten run in Bolivia, and CRB, CSA, Corinthians Alagoano, Potiguar, Vitória da Conquista and many more.
+- **2002:** led ASA de Arapiraca to knock Palmeiras out of the Copa do Brasil. A historic upset.
+- Took a coaching course with World Cup winner Carlos Alberto Parreira, shared conferences with Zico, and gave early chances to players like Deco and Pepe.
+
+A man of rare integrity, unmatched character and a huge heart.
+
+</details>
+
+<div align="center">
+
+<br>
+
 <img src="./assets/languages.svg" width="100%" alt="Languages: Portuguese, English, Japanese, Spanish" />
 
 <br><br>

@@ -8,7 +8,7 @@
 
 <br><br>
 
-<img src="./assets/now.svg" width="100%" alt="Now: Founder at Triminus — Lobby, Academy, Urbanseko" />
+<img src="./assets/now.svg" width="100%" alt="Now: Founder at Triminus — Lobby and Academy" />
 
 <br><br>
 

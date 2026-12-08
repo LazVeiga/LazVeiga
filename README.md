@@ -86,11 +86,6 @@ A man of rare integrity, unmatched character and a huge heart.
 
 <br><br>
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=LazVeiga&show_icons=true&hide_border=true&bg_color=000000&title_color=F5F5F7&text_color=86868B&icon_color=BF5AF2&border_radius=24" alt="GitHub stats" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LazVeiga&layout=compact&hide_border=true&bg_color=000000&title_color=F5F5F7&text_color=86868B&border_radius=24" alt="Top languages" />
-
-<br><br>
-
 <a href="https://linkedin.com/in/lazveiga"><img src="./assets/footer.svg" width="100%" alt="You've seen the work. Now let's talk about yours." /></a>
 
 </div>

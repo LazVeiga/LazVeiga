@@ -8,7 +8,7 @@
 
 <br><br>
 
-<img src="./assets/now.svg" width="100%" alt="Now: Founder at Triminus — Lobby and Academy" />
+<img src="./assets/triminus-card.svg" width="100%" alt="Now: Founder at Triminus, with the animated Triminus logo — Lobby and Academy" />
 
 <br><br>
 

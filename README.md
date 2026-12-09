@@ -12,7 +12,7 @@
 
 <br><br>
 
-<img src="./assets/avante.svg" width="100%" alt="Also now: Founder of avante., a SaaS company, with partner Joseph Cavalcante. Mordecai, the blue jay mascot, gives a thumbs up." />
+<img src="./assets/avante-card.svg" width="100%" alt="Also now: Founder of avante., a SaaS company, with partner Joseph Cavalcante. Mordecai, the blue jay mascot, gives a thumbs up." />
 
 <sub>Founded by me. My partner is <a href="https://github.com/usrJosephC"><b>@usrJosephC</b></a> (Joseph Cavalcante). Together in SaaS development and sales. The blue jay is Mordecai, our mascot.</sub>
 

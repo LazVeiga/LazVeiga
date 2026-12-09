@@ -12,9 +12,9 @@
 
 <br><br>
 
-<img src="./assets/avante.svg" width="100%" alt="Also now: Co-founder at avante., a SaaS company with Joseph Cavalcante. Mordecai, the blue jay mascot, gives a thumbs up." />
+<img src="./assets/avante.svg" width="100%" alt="Also now: Founder of avante., a SaaS company, with partner Joseph Cavalcante. Mordecai, the blue jay mascot, gives a thumbs up." />
 
-<sub>Co-founded with <a href="https://github.com/usrJosephC"><b>@usrJosephC</b></a> (Joseph Cavalcante). Partners in SaaS development and sales. The blue jay is Mordecai, our mascot.</sub>
+<sub>Founded by me. My partner is <a href="https://github.com/usrJosephC"><b>@usrJosephC</b></a> (Joseph Cavalcante). Together in SaaS development and sales. The blue jay is Mordecai, our mascot.</sub>
 
 <br><br>
 
@@ -30,9 +30,9 @@
 <summary><b>&nbsp;The details, if you need them</b></summary>
 <br>
 
-**avante. · Co-founder** <sub>2026 – Present</sub>
+**avante. · Founder** <sub>2026 – Present</sub>
 
-- **The company**: a SaaS company co-founded with [Joseph Cavalcante](https://github.com/usrJosephC). Our own micro-SaaS and SaaS products, plus SaaS built for clients. We split development, security and sales.
+- **The company**: a SaaS company I founded, with [Joseph Cavalcante](https://github.com/usrJosephC) as my partner. Our own micro-SaaS and SaaS products, plus SaaS built for clients. We split development, security and sales.
 - **avante. cura**: clinic management SaaS, with a founding clinic in Maceió. Scheduling and front desk, encrypted tamper-evident records, Asaas payments, NFS-e, subscriptions and a patient app with meal plans and shopping lists. Laravel API, Angular, Docker, CI with PHPUnit, Vitest and Playwright, versioned releases. Next: multi-tenant.
 
 **Grupo RioMais · Product Engineer** <sub>2026</sub>
